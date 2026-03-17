@@ -1,0 +1,58 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome da pe\u00e7a"
+    },
+    "description": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o da pe\u00e7a"
+    },
+    "price": {
+      "type": "number",
+      "description": "Pre\u00e7o da pe\u00e7a"
+    },
+    "size": {
+      "type": "string",
+      "description": "Tamanho da pe\u00e7a"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "vestidos",
+        "blusas",
+        "cal\u00e7as",
+        "saias",
+        "jaquetas",
+        "acess\u00f3rios",
+        "outros"
+      ],
+      "description": "Categoria da pe\u00e7a"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Foto da pe\u00e7a"
+    },
+    "in_stock": {
+      "type": "boolean",
+      "default": true,
+      "description": "Se a pe\u00e7a est\u00e1 em estoque"
+    },
+    "condition": {
+      "type": "string",
+      "enum": [
+        "novo",
+        "seminovo",
+        "usado"
+      ],
+      "default": "seminovo",
+      "description": "Condi\u00e7\u00e3o da pe\u00e7a"
+    }
+  },
+  "required": [
+    "name",
+    "price"
+  ]
+}
